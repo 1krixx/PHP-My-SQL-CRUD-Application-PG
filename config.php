@@ -4,7 +4,7 @@ server with default setting (user 'root' with no password) */
 define('DB_SERVER', 'mysql-9624703-philongeorge123.c.aivencloud.com');
 define('DB_USERNAME', 'avnadmin');
 define('DB_PASSWORD', 'AVNS_2Fx2w-akntF8BtBE4TT');
-define('DB_NAME', 'demo');
+define('DB_NAME', 'CRUD');
 define('DB_PORT', '26859'); 
 /* Attempt to connect to MySQL database */
 $link = mysqli_connect(DB_SERVER, DB_USERNAME, DB_PASSWORD, DB_NAME, DB_PORT);
